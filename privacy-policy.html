@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — QInbox</title>
+<style>
+  :root {
+    --bg: #f5fafa;
+    --card: #ffffff;
+    --ink: #1f292e;
+    --secondary: #61737a;
+    --accent: #00737a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1417;
+      --card: #1c2426;
+      --ink: #e8f2f2;
+      --secondary: #94a8ac;
+      --accent: #2ebdc2;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+  h1 { font-size: 1.9rem; margin: 0 0 4px; }
+  .updated { color: var(--secondary); font-size: 0.9rem; margin: 0 0 40px; }
+  h2 { font-size: 1.2rem; margin: 36px 0 10px; }
+  p, li { color: var(--secondary); }
+  a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  a:hover { text-decoration: underline; }
+  .back { display: inline-block; margin-bottom: 24px; }
+  code { background: var(--card); padding: 2px 6px; border-radius: 6px; font-size: 0.9em; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="index.html">&larr; QInbox</a>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: July 2026</p>
+
+    <p>
+      QInbox is an email triage app that analyzes your inbox to surface what needs your
+      attention and quietly handle the rest. This policy explains what data QInbox accesses,
+      where it goes, and what stays entirely on your device.
+    </p>
+
+    <h2>The short version</h2>
+    <p>
+      Your email content is analyzed on your iPhone, using on-device AI. QInbox does not run
+      servers that read, store, or transmit your message content. The only server-side component
+      QInbox operates — a push-delivery relay, available to paid subscribers only — never sees
+      message subjects, bodies, or senders; it only ever learns that a mailbox changed.
+    </p>
+
+    <h2>What QInbox accesses</h2>
+    <p>When you connect Gmail or Outlook, QInbox requests permission to:</p>
+    <ul>
+      <li>Read your recent messages, so on-device AI can classify them.</li>
+      <li>Mark messages as read, so your provider's unread count reflects what QInbox has
+        already surfaced or quietly handled on your behalf.</li>
+      <li>Send a reply on your behalf, but only when you explicitly compose and choose to send
+        one from within the app — QInbox never sends anything without that direct action.</li>
+    </ul>
+    <p>
+      QInbox never requests permission to delete your email, change account settings, or access
+      anything beyond your mailbox.
+    </p>
+
+    <h2>Where your data is stored</h2>
+    <p>
+      Analyzed messages, the AI's classification decisions, and any reply drafts are stored
+      locally on your device using Apple's on-device data store. QInbox does not upload this
+      data to any server it operates. You can delete this local data at any time from Settings.
+    </p>
+    <p>
+      Your Gmail/Outlook sign-in tokens are stored in your device's Keychain, protected by iOS.
+      For free-tier use, these tokens never leave your device.
+    </p>
+
+    <h2>The optional push-delivery relay (paid subscribers only)</h2>
+    <p>
+      QInbox's free tier checks your inbox periodically in the background. Subscribers to the
+      optional "Reliable Notifications" tier get near-instant push alerts instead, via a small
+      relay service QInbox operates on Google Cloud. This relay:
+    </p>
+    <ul>
+      <li>Registers a mailbox-change subscription with Gmail on your behalf, using your Gmail
+        refresh token — stored server-side only for the duration of an active subscription.</li>
+      <li>Receives a notification containing only your email address and a Gmail
+        <code>historyId</code> (an opaque change marker) — never a subject, sender, or message
+        body.</li>
+      <li>Forwards a silent push notification to your device, which then runs the same
+        on-device analysis as a normal refresh — the relay never performs any analysis itself
+        and never sees the result.</li>
+    </ul>
+    <p>
+      If you cancel your subscription or disconnect your account, QInbox stops the mailbox
+      subscription and deletes the corresponding server-side record, including your refresh
+      token and device push token.
+    </p>
+
+    <h2>Third-party services</h2>
+    <p>QInbox integrates with the following third parties, each governed by their own privacy policy:</p>
+    <ul>
+      <li><strong>Google</strong> (Gmail API, sign-in) — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+      <li><strong>Microsoft</strong> (Outlook/Microsoft Graph, sign-in) — <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Microsoft Privacy Statement</a></li>
+      <li><strong>Apple</strong> (App Store subscriptions, push notifications, on-device AI) — <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></li>
+    </ul>
+
+    <h2>Your controls</h2>
+    <p>
+      From Settings, you can disconnect your email account (revoking QInbox's access and
+      deleting locally stored data), delete locally stored analysis data on demand, and manage
+      or cancel your subscription through Apple's standard subscription management.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      If this policy changes in a way that affects what data QInbox accesses or how it's used,
+      the "Last updated" date above will change and, where required, you'll be asked to
+      re-consent to any new permissions the next time you sign in.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about this policy or your data can be sent to
+      <a href="mailto:mclynn1229@yahoo.com">mclynn1229@yahoo.com</a>.
+    </p>
+  </div>
+</body>
+</html>

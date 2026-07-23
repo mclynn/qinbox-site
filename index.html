@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QInbox — Calm email, handled on your device</title>
+<style>
+  :root {
+    --bg: #f5fafa;
+    --card: #ffffff;
+    --ink: #1f292e;
+    --secondary: #61737a;
+    --accent: #00737a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1417;
+      --card: #1c2426;
+      --ink: #e8f2f2;
+      --secondary: #94a8ac;
+      --accent: #2ebdc2;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+  h1 {
+    font-size: 2.2rem;
+    margin: 0 0 8px;
+  }
+  .tagline {
+    color: var(--secondary);
+    font-size: 1.1rem;
+    margin: 0 0 40px;
+  }
+  .card {
+    background: var(--card);
+    border-radius: 18px;
+    padding: 24px 28px;
+    margin-bottom: 20px;
+  }
+  .card h2 {
+    font-size: 1.1rem;
+    margin: 0 0 10px;
+  }
+  .card p {
+    color: var(--secondary);
+    margin: 0;
+  }
+  footer {
+    margin-top: 48px;
+    color: var(--secondary);
+    font-size: 0.9rem;
+  }
+  footer a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  footer a:hover { text-decoration: underline; }
+  a.link { color: var(--accent); text-decoration: none; font-weight: 600; }
+  a.link:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>QInbox</h1>
+    <p class="tagline">Calm email triage that runs on your device, not someone else's server.</p>
+
+    <div class="card">
+      <h2>What it does</h2>
+      <p>
+        QInbox connects to Gmail or Outlook, reads your recent messages, and uses on-device AI
+        to sort what actually needs your attention from what can be handled quietly — no anxious
+        inbox-zero pressure, just a calm daily read of what matters.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Where your data lives</h2>
+      <p>
+        Message content is analyzed entirely on-device. QInbox's optional paid tier adds a
+        push-delivery relay for near-instant alerts — that relay only ever learns that a mailbox
+        changed, never what changed. See the <a class="link" href="privacy-policy.html">privacy
+        policy</a> for the full picture.
+      </p>
+    </div>
+
+    <footer>
+      <a class="link" href="privacy-policy.html">Privacy Policy</a>
+      &nbsp;·&nbsp;
+      <a class="link" href="terms-of-service.html">Terms of Service</a>
+    </footer>
+  </div>
+</body>
+</html>
